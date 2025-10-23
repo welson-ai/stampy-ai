@@ -1,0 +1,23 @@
+.container-search-results {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  overflow: auto;
+  height: 450px;
+}
+
+.search-result {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  border-top: 1px solid var(--border);
+  padding: var(--spacing-32);
+  gap: var(--spacing-16);
+}
+.search-result:hover {
+  background-color: var(--hover-background);
+}
+.search-result svg {
+  margin-top: var(--spacing-4);
+  flex-shrink: 0;
+}

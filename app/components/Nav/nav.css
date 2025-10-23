@@ -1,0 +1,33 @@
+.top-header {
+  padding: var(--spacing-32);
+}
+.top-nav {
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: row;
+  align-items: center;
+}
+
+.top-logo svg {
+  color: var(--colors-teal-500);
+  max-height: 91px;
+  max-width: 174px;
+  width: 100%;
+  height: 100%;
+}
+
+.top-logo {
+  padding: 0 var(--spacing-56) 0 0;
+}
+
+.top-menu {
+  display: flex;
+  gap: var(--spacing-40);
+  list-style: none;
+}
+
+.top-menu svg {
+  aspect-ratio: 1;
+  object-fit: contain;
+  object-position: center;
+}

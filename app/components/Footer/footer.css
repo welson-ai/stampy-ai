@@ -1,0 +1,7 @@
+@media (max-width: 1136px) {
+  .footer-contents {
+    flex-direction: column;
+    gap: 32px;
+    margin-bottom: 0;
+  }
+}
